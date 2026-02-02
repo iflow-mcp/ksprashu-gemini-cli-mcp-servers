@@ -150,3 +150,24 @@ You MUST follow these 5 rules when creating a prompt for a specialist:
 ```
 """
     return prompt_text.format(args=prompt)
+
+
+def main():
+    """Entry point for running the MCP server"""
+    import sys
+    import asyncio
+
+    # Check for required environment variable
+    import os
+    gemini_tasks_dir = os.path.expanduser("~/tmp/gemini-tasks")
+    if not os.path.exists(gemini_tasks_dir):
+        print(f"Warning: Required directory does not exist: {gemini_tasks_dir}")
+        print("Please create it with: mkdir -p ~/tmp/gemini-tasks/")
+        sys.exit(1)
+
+    # Run the MCP server
+    mcp.run(transport="stdio")
+
+
+if __name__ == "__main__":
+    main()

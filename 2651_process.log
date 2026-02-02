@@ -1,0 +1,7 @@
+[2026-02-02 03:28:44] [开始] 开始分析项目 ksprashu-gemini-cli-mcp-servers
+[2026-02-02 03:28:50] [信息] 项目语言类型: python
+[2026-02-02 03:28:50] [信息] 项目包含3个独立MCP服务器: promptgen_server, superagent_server, dynagent_server
+[2026-02-02 03:31:36] [信息] 包名: iflow-mcp_ksprashu_gemini-cli-mcp-servers
+[2026-02-02 03:33:52] [信息] 创建必要目录 ~/tmp/gemini-tasks
+[2026-02-02 03:34:34] [成功] 本地测试通过，检测到0个工具（使用prompt装饰器）
+[2026-02-02 03:34:34] [信息] 使用环境变量: PYTHONPATH=/usr/local/lib/python3.11/site-packages

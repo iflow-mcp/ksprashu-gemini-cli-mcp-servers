@@ -1,10 +1,13 @@
 [project]
-name = "gemini-cli-mcp-servers"
+name = "iflow-mcp_ksprashu_gemini-cli-mcp-servers"
 version = "0.1.0"
 requires-python = ">=3.13"
 dependencies = [
     "fastmcp>=2.12.4",
 ]
+
+[project.scripts]
+gemini-mcp-servers = "superagent_server.main:main"
 
 [project.optional-dependencies]
 dev = [
